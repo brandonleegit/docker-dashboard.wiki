@@ -11,5 +11,6 @@ Your directory structure will look similar to the following:
 ## Known issues
 
 Currently, when you spin the container, while it is initially running the script to pull the docker metrics, it will show a 403 forbidden error if you immediately browse to the site. This is due to Nginx trying to do a directory browse since it doesn't have the first seed of the metrics page. This will go away and display once the script initially finishes.
+
 ![forbidden](https://github.com/user-attachments/assets/5da96bb6-4eb8-4cdd-80c2-d1d5da7c7f80)
 
