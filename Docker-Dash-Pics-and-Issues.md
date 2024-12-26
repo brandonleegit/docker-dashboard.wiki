@@ -1,5 +1,6 @@
 ## Images of the Dashboard
  
+Your directory structure will look similar to the following: 
 
 ![directory structure](https://github.com/user-attachments/assets/42c6ff4a-ed6d-4b92-9fbd-1cbaee6e0c2d)
 
